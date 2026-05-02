@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Env files
+.env
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Data
+resumes/
